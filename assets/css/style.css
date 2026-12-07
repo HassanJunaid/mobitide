@@ -1,0 +1,297 @@
+/* Timeless Elegance Color Scheme */
+body{
+  font-family: "Now" !important;
+}
+
+/* Text Colors */
+.text-black {
+    color: #000000 !important; /* Black */
+}
+
+.text-crisp-white {
+    color: #FFFFFF !important; /* Crisp White */
+}
+
+.text-gray {
+    color: #EEEEEE !important; /* Warm Gold */
+}
+
+/* Background Colors */
+
+.bg-crisp-white {
+    background-color: #FFFFFF !important; /* Crisp White */
+}
+
+.bg-gray {
+    background-color: #EEEEEE !important; /* Warm Gold */
+}
+
+.bg-black {
+    background-color: #000000 !important; /* Black */
+}
+
+/* Transparent Backgrounds */
+.bg-transparent {
+    background-color: transparent !important;
+}
+
+/* Border Colors */
+.border-black {
+    border: 1px solid #00000 !important; /* Black */
+}
+
+.border-crisp-white {
+    border: 1px solid #FFFFFF !important; /* Crisp White */
+}
+
+.border-gray {
+    border: 1px solid #EEEEEE !important; /* Warm Gold */
+}
+
+/* Glowing effect on the logo */
+.glowing-logo {
+    width: 200px; /* Adjust size as needed */
+    height: auto;
+    filter: drop-shadow(0 0 3px rgba(150, 150, 150, 0.8)) drop-shadow(0 0 5px rgba(150, 150, 150, 0.6));
+    /* Optional: Adding a slight rotation or scale for effect */
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+/* Optional: Enhanced effect on hover */
+.glowing-logo:hover {
+    filter: drop-shadow(0 0 3px rgba(150, 150, 150, 1)) drop-shadow(0 0 5px rgba(150, 150, 150, 0.8));
+    
+}
+.icon {
+    width: 20vw; /* 20% of the viewport width */
+    max-width: 100px; /* Optional: Set a maximum width */
+    height: auto; /* Maintain aspect ratio */
+    margin: 0 auto; /* Center the images */
+}
+.glow-text {
+    font-family: 'Arial', sans-serif; /* Choose a classy font */
+    font-size: 25px; /* Adjust size as needed */
+    color: #fff; /* Text color */
+    text-align: center;
+    position: relative;
+    text-decoration: none;
+}
+
+  .mobile-frame {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    height: 500px;
+    border: 8px solid #333;
+    border-radius: 36px;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .mobile-screen {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .mobile-screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .mobile-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5); /* Optional: Add a semi-transparent background for readability */
+  }
+
+  .mobile-info h3, .mobile-info p {
+    margin: 0;
+  }
+
+  .btn-light {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+  }
+
+  .btn-light:hover {
+    background-color: #e0e0e0;
+    color: #000;
+  }
+
+.text-justify {
+    text-align: justify;
+  }
+
+  .text-hyphenated {
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+  }
+      .tabs{
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+      }
+      .nav-tabs {
+            justify-content: center; /* Center tabs horizontally */
+            align-items: center;
+            margin-bottom: 1rem; /* Space between tabs and content */
+        }
+       .nav-tabs .nav-link {
+            border-radius: 50% !important;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000 !important; /* Light gray background for inactive tabs */
+            color: #fff !important; /* Black text for inactive tabs */
+            margin-bottom: 5px !important; /* Remove spacing between tabs */
+           text-align: center;
+           text-decoration: none;
+            margin: 0.25rem;
+        }
+        .tab-content .card {
+            background-color: #000;
+            color: #fff;
+        }
+        .tab-content .card-header {
+            background-color: #333;
+        }
+        .tab-content .card-body {
+            background-color: #000;
+            color: #fff;
+        }
+       ul.nav-tabs{
+        border-radius: 5px !important;
+        border: 0px !important;
+       } 
+
+       .card-custom{
+        height: 200px;
+        width: 200px;
+       }
+
+       
+        #contact-form {
+      display: none;
+    }
+
+    /* Mobile device frame effect */
+    .screen {
+      width: 100%;
+      height: 500px;
+      background-color: #333;
+      padding: 15px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .single-image{
+    width: 300px;
+    height: 500px;
+    }
+/* Custom Table Striped Styles */
+.custom-striped-table thead {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.custom-striped-table tr:nth-child(odd) {
+  background-color: #000000;
+}
+.custom-striped-table tr:nth-child(even) {
+  background-color: #ffffff;
+}
+.custom-striped-table th, .custom-striped-table td {
+  border: none !important;
+  padding: 15px !important;
+}
+
+.custom-striped-table th {
+  font-weight: bold !important;
+  text-align: center !important;
+}
+
+.page-numbers{
+  text-decoration: none;
+  color: black;
+  background: lightgray;
+  padding: 10px 20px 10px 20px;
+  border-radius: 10px;
+
+}
+
+.current {
+  color: white;
+  background: black;
+}
+
+.offcanvas-backdrop {
+    background-color: darkgray !important;
+}
+
+#menu-footer-menu{
+  list-style: none;
+   padding: 0px;
+}
+
+#menu-footer-menu .menu-item a{
+  color: white;
+  padding: 0px !important;
+}
+
+#menu-brands-menu{
+  list-style: none;
+   padding: 0px;
+}
+
+#menu-brands-menu .menu-item a{
+  color: white;
+  padding: 0px !important;
+}
+
+.modal-backdrop{
+  background: lightgray !important;
+}
+
+#carousel-container {
+    width: 100%;
+    height: calc(100vh - 168px);
+    overflow: hidden;
+    position: relative;
+}
+
+#carousel-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobile styles (default) */
+  .desktop_carousel {
+      display: block;
+  }
+ .mobile_carousel {
+      display: none;
+  }
+
+  /* Desktop styles */
+  @media (max-width: 768px) {
+      .desktop_carousel {
+          display: none;
+      }
+      .mobile_carousel {
+          display: block;
+      }
+  }

@@ -1,0 +1,29 @@
+/*
+Theme Name: Mobitide
+Theme URI: https://mobitide.com
+Author: Spidawebs
+Author URI: https://spidawebs.com
+Description: Mobitide is a theme for mobiles aggregator website, developed in-house.
+*/
+@font-face {
+
+  font-family: 'Now';
+
+  src: url('/wp-content/Now-Black.woff') format('woff');
+  src: url('/wp-content/Now-Bold.woff') format('woff');
+  src: url('/wp-content/Now-ExtraBold.woff') format('woff');
+  src: url('/wp-content/Now-ExtraLight.woff') format('woff');
+  src: url('/wp-content/Now-Light.woff') format('woff');
+  src: url('/wp-content/Now-Medium.woff') format('woff');
+  src: url('/wp-content/Now-Regular.woff') format('woff');
+  src: url('/wp-content/Now-SemiBold.woff') format('woff');
+  src: url('/wp-content/Now-Thin.woff') format('woff');
+
+  font-weight: normal;
+    font-style: normal;
+
+}
+
+body{
+  font-family: "Now" !important;
+}
